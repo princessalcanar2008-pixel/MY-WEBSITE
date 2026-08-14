@@ -1,0 +1,316 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+
+<link rel="stylesheet"href="style.css">
+
+ 
+<head> 
+    <meta charset="UTF-8"> 
+ 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+ 
+    <title>My First Website</title> 
+ 
+    <style> 
+ 
+        body { 
+            font-family: Times New Roman,; 
+            margin: 0; 
+            background-color: #F48FB1; 
+            color: #333; 
+        }
+ 
+        header { 
+            background-color:#E91E63; 
+            color: white; 
+            text-align: center; 
+            padding: 40px;
+            font-size:21px 
+            
+        } 
+ 
+        nav { 
+            background-color:#EC407A; 
+            text-align: center; 
+            padding: 15px; 
+r
+        } 
+ 
+        nav a { 
+            color: white; 
+            text-decoration: none; 
+            margin: 20px; 
+            font-weight: bold; 
+        } 
+ 
+        nav a:hover { 
+            color: black; 
+        } 
+ 
+        section { 
+            background-color: white; 
+            margin: 25px auto; 
+            padding: 25px; 
+            width: 80%; 
+            border-radius: 10px; 
+            box-shadow: 0 2px 8px gray; 
+        } 
+ 
+        h2 { 
+            color: #16ODO8;  } 
+ 
+ 
+        img { 
+            display: block; 
+            width: 300px; 
+            margin: 20px auto; 
+            border-radius: 10px; 
+        } 
+ 
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+        } 
+ 
+        th, td { 
+            border: 1px solid #a3386c; 
+            padding: 10px; 
+            text-align: center; 
+        } 
+ 
+        th { 
+            background-color: #E91E63; 
+            color: white; 
+        } 
+ 
+        footer { 
+            background-color:#E91E63; 
+            color: white; 
+            text-align: center; 
+            padding: 20px; 
+            margin-top: 30px; 
+        } 
+ 
+        .button { 
+            display: inline-block; 
+            background-color: #E91E63; 
+            color: white; 
+            padding: 12px 20px; 
+            text-decoration: none; 
+            border-radius: 5px; 
+        } 
+ 
+        .button:hover { 
+            background-color:#EC407A; 
+        } 
+ 
+    </style> 
+</head> 
+ 
+<body> 
+ 
+    <header> 
+       <h1>BEYOND THE NAME: GET TO KNOW PRINCESS</h1> 
+        <p>"In Perfect Time"</p> 
+        <p>Warning: Random Facts About Me Ahead!</p>
+        
+    </header> 
+ 
+    <nav> 
+        <a href="#Personal Information">Personal Information</a> 
+        <a href="#Educational Background">Educational Background</a> 
+        <a href="#Hobies and Interests">Hobies and Interests</a> 
+    <a href="#Favorite View">Favorite View</a> 
+<a href="#Inspirational Qoute">Inspirational Qoute</a> 
+<a href="#Contact">Contact</a> 
+
+</nav> 
+ 
+    <section id="home"> 
+ 
+        <h2>WARM WELCOME TO YOU!</h2> 
+
+ 
+        <p> 
+           Welcome to my persoal profile website! This is my first website that is a simple way of introducing myself. This website is my final performance task entitled "CREATE YOUR OWN WEBSITE". It is a one-page personal website created using Notepad and HTML coding. This project demonstrates my understanding of basic web design and HTML and it allows me to create and organize a simple, functional and presentable website.If you're interested in getting to know me ,keep reading! If not.. well, you're free to leave!
+        </p>
+   </section>
+ 
+ 
+               
+ 
+
+ 
+    <section id="Personal Information"> 
+ 
+        <h2>PERSONAL INFORMATION</h2> 
+
+  <img src="file:///C:/Users/Admin/Pictures/IMG_20260623_190311_621.jpg">
+
+<strong>  <p>FULL NAME:</strong> Princess Lorico Alcanar </p> 
+<strong>  <p>AGE:</strong> 17 Years Old</p> 
+<strong>  <p>BIRHTDATE:</strong> December 24, 2008 </p> 
+<strong>  <p>ADDRESS:</strong> Zone 6 Sitio Calangkawan San Vicente, Libmanan, Camarines Sur, Philippines</p> 
+<strong> <p>FACEBOOK ACCOUNT:</strong> Princess Alcanar </p> 
+<strong><p>INSTAGRAM ACCOUNT:</strong> Princess Alcanar @prin_cxzssa </p> 
+<strong><p>GMAIL ACCOUNT:</strong> princessalcanar2008@gmail.com</p> 
+<strong><p>FATHER: </strong>Andy Sanchez Alcanr</p> 
+<strong><p>MOTHER:</strong> Delia Lorico Alcanar</p> 
+
+</style> 
+       
+
+        </ul> 
+
+
+ 
+    </section>
+
+
+
+
+
+ 
+    <section id="Educational Background">  
+        <h2>EDUCATIONAL BACKGROUND</h2> 
+  <table> 
+ 
+            <tr> 
+                <th>SCHOOL LEVEL </th> 
+                <th>SCHOOL</th> 
+                <th>SCHOOL YEAR</th> 
+            </tr> 
+ 
+            <tr>
+                  <td> Elementary </td> 
+                <td> San Vicente Elementary School</td> 
+                <td>2016-2021</td> 
+            </tr> 
+ 
+            <tr> 
+                <td>Junior High Shool</td> 
+                <td>Dr. Nelson A. Mejia National High School </td> 
+                <td>2021-2025</td> 
+            </tr> 
+ 
+            <tr> 
+                 <td>Senior High School</td> 
+               <td> Dr. Nelson A. Mejia Natinal High School</td> 
+                <td> 2025-2027</td> 
+            </tr> 
+ 
+        </table>  
+
+        
+   </section>
+
+ 
+  
+<section id="Hobies and Interests"> 
+
+ <h2>HOBIES AND INTERESTS</h2>
+<p>
+During my free time, I enjoy doing the following activities:
+<ul>
+
+<img src="file:///C:/Users/Admin/Desktop/MY_FIRST_WEBSITE/IMG_20260614_202454.jpg">
+<center>Eating</center> 
+ <img src="file:///C:/Users/Admin/Desktop/il_fullxfull.3729959801_j663.webp">
+ <center>Watching Movies and Dramas</Center>
+ 
+ <img src="file:///C:/Users/Admin/Desktop/MY_FIRST_WEBSITE/IMG_20260512_075214_577.jpg">
+ <center>Watching scenery scenes like Sunrise,Sunset, and Moon</Center>
+ 
+  <img src="file:///C:/Users/Admin/Desktop/MY_FIRST_WEBSITE/Messenger_creation_E3C934EA-E730-4229-8852-0BB84D9E809E.jpeg">
+ <center>Taking Pictures</Center>
+ 
+ <img src="file:///C:/Users/Admin/Desktop/MY_FIRST_WEBSITE/IMG_20260620_130118.jpg">
+<img src="file:///C:/Users/Admin/Desktop/MY_FIRST_WEBSITE/Messenger_creation_888DA194-3D5F-4A05-B95C-BD478E747BE7.jpeg">
+ <center>I love Nature Trips, Road Trips, and Food trips </Center>
+ 
+<img src="file:///C:/Users/Admin/Desktop/MY_FIRST_WEBSITE/IMG_20251121_210811_262.jpg">
+
+ <center>Playing some sports  </Center>
+ <img src="file:///C:/Users/Admin/Desktop/il_fullxfull.3729959801_j663.webp">
+
+
+
+ <center>I am interested on Human Health </Center>
+ 
+
+</Ul>
+</section>
+
+  
+    
+<section id="Favorite View">
+ <h2> FAVORITE VIEW <h2>
+
+<iframe 
+        width="500" 
+        height="310" 
+        src="file:///C:/Users/Admin/Downloads/tiktokio.com1786588751_TlzA1pKV4DBEyEJN7Vug.mp4" 
+        title="YouTube video" 
+        allowfullscreen> 
+    </iframe>
+
+</section>
+
+
+
+
+
+
+<section id="Inspirational Qoute">
+ <h2> INSPIRATIONAL QOUTE </h2>
+
+<center><p> "For I know the plans I have for you," declare the lord, "Plans to prosper you and not to harm you, Plans to give you hope and future."</Center>
+
+
+<center> Jeremiah 29:11  </Center>
+ 
+   </section>
+
+ 
+
+
+
+
+
+
+
+ </section>
+
+
+
+
+<section id="Contact">
+ 
+        <h2>Contact Me</h2> 
+ 
+        <p> 
+            You can contact me through my school email. 
+        </p> 
+ 
+        <a class="button" 
+           href="princessalcanar2008@gmail.com"> 
+           Send Me an Email 
+        </a> 
+ 
+
+</section> 
+ 
+    <footer> 
+ 
+        <p> 
+            © 2026 My First Website 
+        </p> 
+ 
+        <p> 
+            Created by: PRINCESS LORICO ALCANAR 
+        </p> 
+ 
+    </footer> 
+ 
+</body> 
+</html>
